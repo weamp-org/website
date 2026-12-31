@@ -6,7 +6,7 @@ import { FaGithub } from "react-icons/fa6";
 export const metadata: Metadata = {
   title: "Work",
   description:
-    "What we're working on now — Menim, Uni Pasco Hub, and Worth Knowing.",
+    "What we're working on now — Menim, Uni Pasco Hub, Worth Knowing, and Unstack Learning.",
   alternates: {
     canonical: "/work",
   },
@@ -14,13 +14,13 @@ export const metadata: Metadata = {
     url: "/work",
     title: "Work · WeAMP",
     description:
-      "What we're working on now — Menim, Uni Pasco Hub, and Worth Knowing.",
+      "What we're working on now — Menim, Uni Pasco Hub, Worth Knowing, and Unstack Learning.",
   },
   twitter: {
     card: "summary_large_image",
     title: "Work · WeAMP",
     description:
-      "What we're working on now — Menim, Uni Pasco Hub, and Worth Knowing.",
+      "What we're working on now — Menim, Uni Pasco Hub, Worth Knowing, and Unstack Learning.",
   },
 };
 
@@ -127,6 +127,28 @@ export default function Work() {
                 from it. Topics could include economics, science, history,
                 human anatomy, and more.
               </p>
+            </article>
+            <article id="unstack-learning" className="border-t py-8 last:border-b scroll-mt-16">
+              <h2 className="font-heading text-2xl font-normal tracking-tight text-foreground">
+                Unstack Learning
+              </h2>
+              <p className="mt-3 leading-relaxed text-foreground">
+                Free academic help for learners — get unstuck, keep learning.
+              </p>
+              <p className="mt-3 leading-relaxed text-foreground/80">
+                Unstack Learning complements formal education. Learners request
+                help with what they&apos;re stuck on, and suitable teachers
+                review and respond. The goal is learner understanding and
+                independence, not answers alone.
+              </p>
+              <a
+                href="https://unstacklearning.weamp.org"
+                target="_blank"
+                rel="noopener noreferrer"
+                className="mt-5 inline-block text-primary underline-offset-4 transition-colors hover:underline"
+              >
+                Visit Unstack Learning →
+              </a>
             </article>
           </div>
         </div>

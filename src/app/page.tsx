@@ -48,6 +48,12 @@ const projects = [
     slug: "worth-knowing",
     description: "A place to discover and share things worth knowing.",
   },
+  {
+    name: "Unstack Learning",
+    slug: "unstack-learning",
+    description:
+      "Free academic help for learners — get unstuck, keep learning.",
+  },
 ];
 
 function Eyebrow({ children }: { children: ReactNode }) {
