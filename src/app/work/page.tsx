@@ -6,7 +6,7 @@ import { FaGithub } from "react-icons/fa6";
 export const metadata: Metadata = {
   title: "Work",
   description:
-    "What we're working on now — Menim, Uni Pasco Hub, Worth Knowing, and Unstack Learning.",
+    "What we're working on now — Menim, Unstack Learning, Uni Pasco Hub, and Worth Knowing.",
   alternates: {
     canonical: "/work",
   },
@@ -14,13 +14,13 @@ export const metadata: Metadata = {
     url: "/work",
     title: "Work · WeAMP",
     description:
-      "What we're working on now — Menim, Uni Pasco Hub, Worth Knowing, and Unstack Learning.",
+      "What we're working on now — Menim, Unstack Learning, Uni Pasco Hub, and Worth Knowing.",
   },
   twitter: {
     card: "summary_large_image",
     title: "Work · WeAMP",
     description:
-      "What we're working on now — Menim, Uni Pasco Hub, Worth Knowing, and Unstack Learning.",
+      "What we're working on now — Menim, Unstack Learning, Uni Pasco Hub, and Worth Knowing.",
   },
 };
 
@@ -78,6 +78,50 @@ export default function Work() {
                 Visit Menim →
               </a>
             </article>
+            <article id="unstack-learning" className="border-t py-8 last:border-b scroll-mt-16">
+              <h2 className="font-heading text-2xl font-normal tracking-tight text-foreground">
+                Unstack Learning
+              </h2>
+              <p className="mt-3 leading-relaxed text-foreground">
+                Free academic help for learners — get unstuck, keep learning.
+              </p>
+              <p className="mt-3 leading-relaxed text-foreground/80">
+                Unstack Learning complements formal education. Learners request
+                help with what they&apos;re stuck on, and suitable teachers
+                review and respond. The goal is learner understanding and
+                independence, not answers alone.
+              </p>
+              <div className="mt-5 flex flex-wrap items-center gap-x-6 gap-y-3">
+                <a
+                  href="https://unstacklearning.weamp.org"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="inline-block text-primary underline-offset-4 transition-colors hover:underline"
+                >
+                  Visit Unstack Learning →
+                </a>
+                <a
+                  href="https://github.com/weamp-org/unstack-learning-frontend"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  aria-label="Unstack Learning frontend source code on GitHub"
+                  className="inline-flex items-center gap-2 text-primary underline-offset-4 transition-colors hover:underline"
+                >
+                  <FaGithub className="h-4 w-4" />
+                  Frontend
+                </a>
+                <a
+                  href="https://github.com/weamp-org/unstack-learning-backend"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  aria-label="Unstack Learning backend source code on GitHub"
+                  className="inline-flex items-center gap-2 text-primary underline-offset-4 transition-colors hover:underline"
+                >
+                  <FaGithub className="h-4 w-4" />
+                  Backend
+                </a>
+              </div>
+            </article>
             <article id="uni-pasco-hub" className="border-t py-8 last:border-b scroll-mt-16">
               <h2 className="font-heading text-2xl font-normal tracking-tight text-foreground">
                 Uni Pasco Hub
@@ -127,28 +171,6 @@ export default function Work() {
                 from it. Topics could include economics, science, history,
                 human anatomy, and more.
               </p>
-            </article>
-            <article id="unstack-learning" className="border-t py-8 last:border-b scroll-mt-16">
-              <h2 className="font-heading text-2xl font-normal tracking-tight text-foreground">
-                Unstack Learning
-              </h2>
-              <p className="mt-3 leading-relaxed text-foreground">
-                Free academic help for learners — get unstuck, keep learning.
-              </p>
-              <p className="mt-3 leading-relaxed text-foreground/80">
-                Unstack Learning complements formal education. Learners request
-                help with what they&apos;re stuck on, and suitable teachers
-                review and respond. The goal is learner understanding and
-                independence, not answers alone.
-              </p>
-              <a
-                href="https://unstacklearning.weamp.org"
-                target="_blank"
-                rel="noopener noreferrer"
-                className="mt-5 inline-block text-primary underline-offset-4 transition-colors hover:underline"
-              >
-                Visit Unstack Learning →
-              </a>
             </article>
           </div>
         </div>

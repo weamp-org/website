@@ -38,6 +38,12 @@ const projects = [
     description: "Software for independent retail businesses.",
   },
   {
+    name: "Unstack Learning",
+    slug: "unstack-learning",
+    description:
+      "Free academic help for learners — get unstuck, keep learning.",
+  },
+  {
     name: "Uni Pasco Hub",
     slug: "uni-pasco-hub",
     description:
@@ -47,12 +53,6 @@ const projects = [
     name: "Worth Knowing",
     slug: "worth-knowing",
     description: "A place to discover and share things worth knowing.",
-  },
-  {
-    name: "Unstack Learning",
-    slug: "unstack-learning",
-    description:
-      "Free academic help for learners — get unstuck, keep learning.",
   },
 ];
 
