@@ -56,7 +56,7 @@ export default function About() {
           </h1>
           <div className="mt-6 space-y-5 text-lg leading-relaxed text-foreground/80">
             <p>
-              WeAMP is a group of people who work together to address
+              WeAMP is an organization where we work together to address
               meaningful problems, contributing towards a better world.
             </p>
             <p>

@@ -33,7 +33,7 @@ export const metadata: Metadata = {
     template: `%s · ${SITE_NAME}`,
   },
   description:
-    "WeAMP is a group of people who work together to address meaningful problems, contributing towards a better world.",
+    "WeAMP is an organization where we work together to address meaningful problems, contributing towards a better world.",
   alternates: {
     canonical: "/",
   },
@@ -44,13 +44,13 @@ export const metadata: Metadata = {
     siteName: SITE_NAME,
     title: `${SITE_NAME} — ${SITE_TAGLINE}`,
     description:
-      "WeAMP is a group of people who work together to address meaningful problems, contributing towards a better world.",
+      "WeAMP is an organization where we work together to address meaningful problems, contributing towards a better world.",
   },
   twitter: {
     card: "summary_large_image",
     title: `${SITE_NAME} — ${SITE_TAGLINE}`,
     description:
-      "WeAMP is a group of people who work together to address meaningful problems, contributing towards a better world.",
+      "WeAMP is an organization where we work together to address meaningful problems, contributing towards a better world.",
   },
 };
 

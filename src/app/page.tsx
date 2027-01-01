@@ -8,7 +8,7 @@ export const metadata: Metadata = {
     absolute: "WeAMP — We Address Meaningful Problems",
   },
   description:
-    "WeAMP is a group of people working together to address meaningful problems and contribute towards a better world. See how we work and what we're working on.",
+    "WeAMP is an organization where we work together to address meaningful problems and contribute towards a better world. See how we work and what we're working on.",
   alternates: {
     canonical: "/",
   },
@@ -16,13 +16,13 @@ export const metadata: Metadata = {
     url: "/",
     title: "WeAMP — We Address Meaningful Problems",
     description:
-      "WeAMP is a group of people working together to address meaningful problems and contribute towards a better world. See how we work and what we're working on.",
+      "WeAMP is an organization where we work together to address meaningful problems and contribute towards a better world. See how we work and what we're working on.",
   },
   twitter: {
     card: "summary_large_image",
     title: "WeAMP — We Address Meaningful Problems",
     description:
-      "WeAMP is a group of people working together to address meaningful problems and contribute towards a better world. See how we work and what we're working on.",
+      "WeAMP is an organization where we work together to address meaningful problems and contribute towards a better world. See how we work and what we're working on.",
   },
 };
 
@@ -74,8 +74,8 @@ export default function Home() {
             We Address Meaningful Problems.
           </h1>
           <p className="mx-auto mt-6 max-w-xl text-lg leading-relaxed text-muted-foreground sm:text-xl">
-            WeAMP is a group of people who work together to address meaningful
-            problems, contributing towards a better world.
+            WeAMP is an organization where we work together to address
+            meaningful problems, contributing towards a better world.
           </p>
           <div className="mt-10 flex flex-col items-center justify-center gap-3 sm:flex-row">
             <Link
